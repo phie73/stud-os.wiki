@@ -5,7 +5,7 @@ Setup
 [qemu](https://www.qemu.org/download/#linux)
 
 ## seL4 
-[host dependencies](https://docs.sel4.systems/projects/buildsystem/host-dependencies.html)
+[host dependencies](https://docs.sel4.systems/projects/buildsystem/host-dependencies.html) \\
 [hello world tutorial](https://docs.sel4.systems/Tutorials/hello-world.html)
 
 ## Docker setup
